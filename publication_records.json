@@ -78190,6 +78190,65 @@
     "Think of the children!: Relationships between nudity‐related experiences in childhood, body image, self‐esteem and adjustment"
    ]
   },
+  "10.1111/chso.70134": {
+   "DOI": "10.1111/chso.70134",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-0424-6687",
+     "family": "Stutesman",
+     "given": "Megan G."
+    },
+    {
+     "family": "Adams",
+     "given": "Molly L."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6807-5346",
+     "family": "Blaylock",
+     "given": "Danielle L."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9953-8211",
+     "family": "Dautel",
+     "given": "Jocelyn B."
+    }
+   ],
+   "container-title": [
+    "Children &amp; Society"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      28
+     ]
+    ],
+    "date-time": "2026-11-28T18:31:16Z",
+    "timestamp": 1795890676000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      28
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      28
+     ]
+    ]
+   },
+   "title": [
+    "Bridging Divides: Children's Perspectives on Integrated Education in Northern Ireland"
+   ]
+  },
   "10.1111/imig.13052": {
    "DOI": "10.1111/imig.13052",
    "author": [
@@ -158843,6 +158902,7 @@
    "10.1037/dev0001274",
    "10.1037/pac0000485",
    "10.1037/pspi0000538",
+   "10.1111/chso.70134",
    "10.1111/pops.70176",
    "10.4324/9781003288251-3"
   ],
