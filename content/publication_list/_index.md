@@ -3,6 +3,8 @@
 
  Note that this list is automatically generated and may not be exhaustive (or entirely accurate). Authors <span class='member'>highlighted like this</span> are members of the International Contact Research Network.
 
+- <span class='member'>Mikołajczak, G.</span>, Fisher, A. N., Becker, J. C., Saguy, T. & Ryan, M. K. (2026). **From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality.** *Social Psychological and Personality Science* [https://doi.org/10.1177/19485506261508534](https://doi.org/10.1177/19485506261508534)
+
 - <span class='member'>Birtel, M. D.</span> & Luminet, O. (2026). **No Words for Intergroup Feelings: Intergroup Empathy Mediates the Relationship Between Alexithymia and Intergroup Relations.** *Journal of Applied Social Psychology* [https://doi.org/10.1111/jasp.70111](https://doi.org/10.1111/jasp.70111)
 
 - <span class='member'>Meleady, R.</span>, <span class='member'>Kotzur, P. F.</span>, <span class='member'>Shulman, D.</span>, <span class='member'>Hodson, G.</span>, Crisp, R. J., <span class='member'>Blaylock, D.</span>, Hughes, J., <span class='member'>Van Zalk, M. H. W.</span> & Schmid, K. (2026). **The more, the better? Evidence of parallel growth in intergroup contact quantity and quality over time.** *Journal of Personality and Social Psychology* [https://doi.org/10.1037/pspi0000538](https://doi.org/10.1037/pspi0000538)
