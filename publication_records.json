@@ -85683,6 +85683,63 @@
     "Revisiting Spontaneous Trait Inferences: Questions, Challenges, and Intradisciplinary Connections"
    ]
   },
+  "10.1111/spc3.70195": {
+   "DOI": "10.1111/spc3.70195",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0002-3224-5881",
+     "family": "Biedron",
+     "given": "Henry Winslow"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0692-0022",
+     "family": "Reimer",
+     "given": "Nils Karl"
+    }
+   ],
+   "container-title": [
+    "Social and Personality Psychology Compass"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      5
+     ]
+    ],
+    "date-time": "2026-12-05T07:12:21Z",
+    "timestamp": 1796454741000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      4
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "title": [
+    "A Social Psychological Perspective on Structural Violence"
+   ]
+  },
   "10.1111/vox.13479": {
    "DOI": "10.1111/vox.13479",
    "author": [
@@ -158584,7 +158641,8 @@
    "10.1037/pspa0000240",
    "10.1037/pspi0000404",
    "10.1037/pspi0000426",
-   "10.1037/xge0001743"
+   "10.1037/xge0001743",
+   "10.1111/spc3.70195"
   ],
   "0000-0002-0776-6151": [
    "10.1007/s12134-022-00967-w",
