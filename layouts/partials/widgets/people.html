@@ -35,7 +35,7 @@
 
   {{if $query | and (gt (len $page.Params.content.user_groups) 1) }}
   <div class="col-md-12">
-    <h2 class="mb-4">{{ $group_name | markdownify }}</h2>
+    <h2 class="{{ if $is_members }}mb-3{{ else }}mb-4{{ end }}">{{ $group_name | markdownify }}</h2>
   </div>
   {{end}}
 
@@ -45,21 +45,29 @@
     <div class="member-search-wrap">
       <div class="member-filter-bar" role="search" aria-label="Search network members">
         <label for="member-search" class="sr-only">Search network members by name or affiliation</label>
+        <svg class="member-filter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.3-4.3"/>
+        </svg>
         <input
           type="search"
           id="member-search"
           class="member-filter-input"
-          placeholder="Find a member by name or affiliation…"
+          placeholder="Search by name or affiliation…"
           autocomplete="off"
           spellcheck="false"
           aria-describedby="member-search-count"
         >
-        <button type="button" id="member-search-clear" class="member-filter-clear" hidden>Clear</button>
+        <button type="button" id="member-search-clear" class="member-filter-clear" aria-label="Clear search" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8"/>
+          </svg>
+        </button>
       </div>
-      <p id="member-search-count" class="member-search-count" role="status" aria-live="polite" aria-atomic="true">Showing all {{ len $query }} network members</p>
+      <p id="member-search-count" class="member-search-count" role="status" aria-live="polite" aria-atomic="true">{{ len $query }} network members</p>
       <div id="member-search-empty" class="member-search-empty" hidden>
-        <p>No network members match <strong id="member-search-query"></strong>. Try a different name or affiliation.</p>
-        <button type="button" id="member-search-reset" class="member-search-reset">Show all members</button>
+        <p>No members match <strong id="member-search-query"></strong>. Try another name or affiliation.</p>
+        <button type="button" id="member-search-reset" class="member-search-reset">Show all {{ len $query }} members</button>
       </div>
     </div>
   </div>
@@ -110,6 +118,7 @@
 (function () {
   var root = document.querySelector('[data-member-search-root]');
   if (!root) return;
+  var bar = root.querySelector('.member-filter-bar');
   var input = root.querySelector('#member-search');
   var clearBtn = root.querySelector('#member-search-clear');
   var resetBtn = root.querySelector('#member-search-reset');
@@ -164,9 +173,11 @@
       queryLabel.textContent = '\u201c' + raw + '\u201d';
     }
     if (!raw) {
-      count.textContent = 'Showing all ' + total + ' network members';
+      count.textContent = total + ' network members';
+    } else if (visible === 0) {
+      count.textContent = '0 of ' + total + ' members';
     } else {
-      count.textContent = 'Showing ' + visible + ' of ' + total + ' network members';
+      count.textContent = 'Showing ' + visible + ' of ' + total + ' members';
     }
   }
 
@@ -176,9 +187,17 @@
     input.focus();
   }
 
+  if (bar) {
+    bar.addEventListener('click', function (e) {
+      if (e.target !== clearBtn && !clearBtn.contains(e.target)) {
+        input.focus();
+      }
+    });
+  }
   input.addEventListener('input', applyFilter);
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && input.value) {
+      e.preventDefault();
       clearSearch();
     }
   });
