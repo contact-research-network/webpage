@@ -43,6 +43,84 @@ $dark-bg: #0B1A33;
   color: $peach !important;
 }
 
+/* Switch to the compact navbar below Bootstrap's xl breakpoint (1200px) so the
+   8 top-level links never wrap or crowd the theme toggle at 992-1150px. Mirrors
+   Wowchemy's mobile navbar rules that otherwise only apply <= 991.98px. */
+@media (min-width: 1200px) {
+  #navbar-main .navbar-nav .nav-link {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  html {
+    scroll-padding-top: 50px;
+  }
+  body {
+    margin-top: 50px;
+  }
+  .page-wrapper,
+  .home-section.fullscreen {
+    min-height: calc(100vh - 50px);
+  }
+  .navbar {
+    height: 50px;
+  }
+  .navbar-brand-mobile-wrapper {
+    position: absolute;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+  }
+  .navbar-brand-mobile-wrapper .navbar-brand {
+    margin: 0 auto;
+    pointer-events: auto;
+  }
+  .navbar-brand img {
+    max-height: 40px;
+  }
+  .navbar-toggler {
+    position: relative;
+    z-index: 1;
+    border-color: transparent;
+    color: $navy;
+  }
+  .dark .navbar-toggler {
+    color: #FFFFFF;
+  }
+  #navbar-main .nav-icons {
+    position: relative;
+    z-index: 1;
+  }
+  #navbar-main .main-menu-item {
+    text-align: left !important;
+    padding-left: 0;
+  }
+  .navbar-collapse {
+    z-index: 1031 !important;
+    position: absolute;
+    left: 0;
+    top: 50px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E3E7EF;
+    text-align: center !important;
+  }
+  .dark .navbar-collapse {
+    background-color: $dark-bg;
+    border-bottom-color: #1E3050;
+  }
+  #navbar-main .main-menu-item .nav-item {
+    padding: 10px 15px !important;
+  }
+  #navbar-main .main-menu-item .nav-item .nav-link {
+    padding: 5px 15px !important;
+  }
+  .i18n-dropdown .nav-link::after {
+    content: none;
+  }
+}
+
 /* === HOME HERO === */
 /* Navy band in light and dark mode. Text on the left and the logo mosaic on
    the right, both inside the same 1140px column as the sections below. */
