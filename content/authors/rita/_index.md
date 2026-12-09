@@ -8,7 +8,7 @@ superuser: true
 weight: 22
 
 # Role/position
-role: Research Fellow
+role: 'Research Fellow<span class="role-line">Former Secretary</span>'
 
 # Organizations/Affiliations
 organizations:
@@ -30,5 +30,5 @@ social:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Network Committee
+- Former Network Committee
 ---
