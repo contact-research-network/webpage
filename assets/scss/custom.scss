@@ -368,6 +368,138 @@ $red-text: #D2323A;
   margin-top: 0.5rem;
 }
 
+/* === PEOPLE WIDGET: NETWORK MEMBERS SEARCH === */
+/* Visual precedent: .ann-filter-bar / .ann-filter-input in layouts/post/list.html */
+.people-widget .member-search-wrap {
+  max-width: 540px;
+  margin: 0 auto 1.5rem;
+}
+
+.people-widget .member-filter-bar {
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.people-widget .member-filter-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  background-color: #fff;
+  color: #212529;
+  text-align: left;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.people-widget .member-filter-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.people-widget .member-filter-input:focus {
+  border-color: $violet;
+  outline: 2px solid rgba($violet, 0.25);
+  outline-offset: 1px;
+}
+
+.people-widget .member-filter-clear,
+.people-widget .member-search-reset {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid #d0d7e2;
+  border-radius: 4px;
+  background-color: #fff;
+  color: $navy;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.people-widget .member-filter-clear:hover,
+.people-widget .member-search-reset:hover {
+  background-color: #f4f6fa;
+  border-color: $navy;
+}
+
+.people-widget .member-filter-clear:focus,
+.people-widget .member-search-reset:focus {
+  outline: 2px solid rgba($violet, 0.35);
+  outline-offset: 1px;
+}
+
+.people-widget .member-search-count {
+  color: #6c757d;
+  font-size: 0.85rem;
+  margin: 0.55rem 0 0;
+}
+
+.people-widget .member-search-empty {
+  margin: 1.25rem auto 0.5rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid #e3e7ef;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #495057;
+  font-size: 0.92rem;
+}
+
+.people-widget .member-search-empty p {
+  margin: 0 0 0.75rem;
+}
+
+.people-widget .people-person[hidden],
+.people-widget .member-filter-clear[hidden],
+.people-widget .member-search-empty[hidden] {
+  display: none !important;
+}
+
+.dark .people-widget .member-filter-input {
+  background-color: #12284A;
+  border-color: #2E4870;
+  color: #f1f3f5;
+}
+
+.dark .people-widget .member-filter-input::placeholder {
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.dark .people-widget .member-filter-input:focus {
+  border-color: $sky;
+  outline: 2px solid rgba($sky, 0.3);
+}
+
+.dark .people-widget .member-filter-clear,
+.dark .people-widget .member-search-reset {
+  background-color: #12284A;
+  border-color: #2E4870;
+  color: #f1f3f5;
+}
+
+.dark .people-widget .member-filter-clear:hover,
+.dark .people-widget .member-search-reset:hover {
+  background-color: #1b3866;
+  border-color: $sky;
+}
+
+.dark .people-widget .member-filter-clear:focus,
+.dark .people-widget .member-search-reset:focus {
+  outline: 2px solid rgba($sky, 0.4);
+}
+
+.dark .people-widget .member-search-count {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.dark .people-widget .member-search-empty {
+  background-color: #12284A;
+  border-color: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.88);
+}
+
 /* === PUBLICATION LIST: NETWORK MEMBERS (span.member from fetch_publications.py) === */
 .member {
   color: $violet;

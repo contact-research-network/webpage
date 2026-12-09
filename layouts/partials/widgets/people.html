@@ -26,15 +26,44 @@
   {{ $placeholders := slice "teal" "sky" "orange" }}
   {{ $ph := newScratch }}
   {{ $ph.Set "n" 0 }}
+  {{ $has_member_search := false }}
 
   {{ range $page.Params.content.user_groups }}
-  {{ $query := where (where site.Pages "Section" "authors") ".Params.user_groups" "intersect" (slice .) }}
+  {{ $group_name := . }}
+  {{ $query := where (where site.Pages "Section" "authors") ".Params.user_groups" "intersect" (slice $group_name) }}
+  {{ $is_members := and (eq $group_name "Network Members") (gt (len $query) 0) }}
 
   {{if $query | and (gt (len $page.Params.content.user_groups) 1) }}
   <div class="col-md-12">
-    <h2 class="mb-4">{{ . | markdownify }}</h2>
+    <h2 class="mb-4">{{ $group_name | markdownify }}</h2>
   </div>
   {{end}}
+
+  {{ if $is_members }}
+  {{ $has_member_search = true }}
+  <div class="col-md-12" data-member-search-root>
+    <div class="member-search-wrap">
+      <div class="member-filter-bar" role="search" aria-label="Search network members">
+        <label for="member-search" class="sr-only">Search network members by name or affiliation</label>
+        <input
+          type="search"
+          id="member-search"
+          class="member-filter-input"
+          placeholder="Find a member by name or affiliation…"
+          autocomplete="off"
+          spellcheck="false"
+          aria-describedby="member-search-count"
+        >
+        <button type="button" id="member-search-clear" class="member-filter-clear" hidden>Clear</button>
+      </div>
+      <p id="member-search-count" class="member-search-count" role="status" aria-live="polite" aria-atomic="true">Showing all {{ len $query }} network members</p>
+      <div id="member-search-empty" class="member-search-empty" hidden>
+        <p>No network members match <strong id="member-search-query"></strong>. Try a different name or affiliation.</p>
+        <button type="button" id="member-search-reset" class="member-search-reset">Show all members</button>
+      </div>
+    </div>
+  </div>
+  {{ end }}
 
   {{ range $query }}
   {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
@@ -43,7 +72,11 @@
   {{ with site.GetPage (printf "/authors/%s" (path.Base (path.Split .Path).Dir)) }}
     {{ $link = .RelPermalink }}
   {{ end }}
-  <div class="col-12 col-sm-auto people-person">
+  {{ $search_terms := slice .Title }}
+  {{ range .Params.organizations }}
+    {{ with .name }}{{ $search_terms = $search_terms | append . }}{{ end }}
+  {{ end }}
+  <div class="col-12 col-sm-auto people-person"{{ if $is_members }} data-member-card data-member-search="{{ delimit $search_terms " " | lower }}"{{ end }}>
     {{ $src := "" }}
     {{ if site.Params.avatar.gravatar }}
       {{ $src = printf "https://s.gravatar.com/avatar/%s?s=150" (md5 .Params.email) }}
@@ -72,3 +105,89 @@
   {{ end }}
   {{ end }}
 </div>
+{{ if $has_member_search }}
+<script>
+(function () {
+  var root = document.querySelector('[data-member-search-root]');
+  if (!root) return;
+  var input = root.querySelector('#member-search');
+  var clearBtn = root.querySelector('#member-search-clear');
+  var resetBtn = root.querySelector('#member-search-reset');
+  var count = root.querySelector('#member-search-count');
+  var empty = root.querySelector('#member-search-empty');
+  var queryLabel = root.querySelector('#member-search-query');
+  var widget = root.closest('.people-widget');
+  var cards = widget ? Array.prototype.slice.call(widget.querySelectorAll('[data-member-card]')) : [];
+  var total = cards.length;
+  if (!input || !total) return;
+
+  function normalize(str) {
+    return (str || '')
+      .toLowerCase()
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/\u0131/g, 'i')
+      .replace(/\u0111/g, 'd')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .trim();
+  }
+
+  var index = cards.map(function (card) {
+    return {
+      el: card,
+      text: normalize(card.getAttribute('data-member-search'))
+    };
+  });
+
+  function applyFilter() {
+    var raw = input.value.trim();
+    var norm = normalize(raw);
+    var tokens = norm ? norm.split(/\s+/) : [];
+    var visible = 0;
+
+    for (var i = 0; i < index.length; i++) {
+      var entry = index[i];
+      var match = true;
+      for (var j = 0; j < tokens.length; j++) {
+        if (entry.text.indexOf(tokens[j]) === -1) {
+          match = false;
+          break;
+        }
+      }
+      entry.el.hidden = !match;
+      if (match) visible++;
+    }
+
+    clearBtn.hidden = !raw;
+    empty.hidden = visible !== 0;
+    if (queryLabel) {
+      queryLabel.textContent = '\u201c' + raw + '\u201d';
+    }
+    if (!raw) {
+      count.textContent = 'Showing all ' + total + ' network members';
+    } else {
+      count.textContent = 'Showing ' + visible + ' of ' + total + ' network members';
+    }
+  }
+
+  function clearSearch() {
+    input.value = '';
+    applyFilter();
+    input.focus();
+  }
+
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && input.value) {
+      clearSearch();
+    }
+  });
+  clearBtn.addEventListener('click', clearSearch);
+  if (resetBtn) {
+    resetBtn.addEventListener('click', clearSearch);
+  }
+
+  applyFilter();
+})();
+</script>
+{{ end }}
