@@ -18720,61 +18720,6 @@
     "How meta-humanization leads to conciliatory attitudes but not intergroup negotiation: The mediating roles of attribution of secondary emotions and blatant dehumanization"
    ]
   },
-  "10.1016/j.cresp.2026.100297": {
-   "DOI": "10.1016/j.cresp.2026.100297",
-   "author": [
-    {
-     "ORCID": "https://orcid.org/0000-0002-9605-610X",
-     "family": "Finell",
-     "given": "Eerika"
-    },
-    {
-     "family": "Launonen",
-     "given": "Henna-Riikka"
-    },
-    {
-     "family": "Lipponen",
-     "given": "Jukka"
-    },
-    {
-     "family": "Steffens",
-     "given": "Niklas K."
-    }
-   ],
-   "container-title": [
-    "Current Research in Ecological and Social Psychology"
-   ],
-   "created": {
-    "date-parts": [
-     [
-      2026,
-      12,
-      7
-     ]
-    ],
-    "date-time": "2026-12-07T16:28:54Z",
-    "timestamp": 1796660934000
-   },
-   "published": {
-    "date-parts": [
-     [
-      2026,
-      12
-     ]
-    ]
-   },
-   "published-print": {
-    "date-parts": [
-     [
-      2026,
-      12
-     ]
-    ]
-   },
-   "title": [
-    "Identity leadership in a context of heterogeneous groups: An ethnography of a school facing a slow-onset environmental hazard"
-   ]
-  },
   "10.1016/j.ecresq.2024.08.006": {
    "DOI": "10.1016/j.ecresq.2024.08.006",
    "author": [
@@ -84476,6 +84421,74 @@
    },
    "title": [
     "From referendum to reconciliation: How shared values and identities align with a commitment to long‐term collective action"
+   ]
+  },
+  "10.1111/pops.70240": {
+   "DOI": "10.1111/pops.70240",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-7831-2491",
+     "family": "Özkan",
+     "given": "Zafer"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7364-362X",
+     "family": "Uluğ",
+     "given": "Özden Melis"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5346-5053",
+     "family": "Ergün",
+     "given": "Naif"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6227-9698",
+     "family": "Cakal",
+     "given": "Huseyin"
+    }
+   ],
+   "container-title": [
+    "Political Psychology"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      15
+     ]
+    ],
+    "date-time": "2026-12-15T11:32:42Z",
+    "timestamp": 1797334362000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      15
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      15
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2027,
+      2
+     ]
+    ]
+   },
+   "title": [
+    "Beyond the boycott: Psychological motivators of high‐cost solidarity‐based collective action among third parties"
    ]
   },
   "10.1111/rego.12460": {
@@ -158548,6 +158561,7 @@
    "10.1111/asap.12445",
    "10.1111/pops.12836",
    "10.1111/pops.70139",
+   "10.1111/pops.70240",
    "10.1111/sipr.70005",
    "10.1126/sciadv.adj5778",
    "10.1177/01461672251313831",
@@ -158589,6 +158603,7 @@
    "10.1111/ajsp.12667",
    "10.1111/bjso.70002",
    "10.1111/jopy.12803",
+   "10.1111/pops.70240",
    "10.1177/01461672251352899",
    "10.1177/13684302231174402",
    "10.31234/osf.io/efzrn",
@@ -159242,6 +159257,7 @@
    "10.1111/bjso.70002",
    "10.1111/bjso.70057",
    "10.1111/pops.12930",
+   "10.1111/pops.70240",
    "10.1177/13684302231162038",
    "10.1371/journal.pone.0264421",
    "10.15446/rcp.v34n2.115817",
@@ -159614,7 +159630,6 @@
    "10.1002/casp.70094",
    "10.1002/ejsp.2947",
    "10.1002/jcop.22960",
-   "10.1016/j.cresp.2026.100297",
    "10.1016/j.foodcont.2022.109382",
    "10.1016/j.healthplace.2024.103256",
    "10.1016/j.jenvp.2023.102211",
