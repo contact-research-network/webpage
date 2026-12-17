@@ -115089,6 +115089,104 @@
     "Investigating the replicability of the social and behavioural sciences"
    ]
   },
+  "10.31222/osf.io/gws7h": {
+   "DOI": "10.31222/osf.io/gws7h",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0001-5854-628X",
+     "family": "Mita",
+     "given": "Rubens"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2121-5177",
+     "family": "Wallrich",
+     "given": "Lukas"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8686-5325",
+     "family": "Held",
+     "given": "Leonhard"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7531-4333",
+     "family": "Heyard",
+     "given": "Rachel"
+    }
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      16
+     ]
+    ],
+    "date-time": "2026-12-16T17:54:46Z",
+    "timestamp": 1797443686000
+   },
+   "group-title": "MetaArXiv",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      16
+     ]
+    ]
+   },
+   "title": [
+    "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations"
+   ]
+  },
+  "10.31222/osf.io/gws7h_v1": {
+   "DOI": "10.31222/osf.io/gws7h_v1",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0001-5854-628X",
+     "family": "Mita",
+     "given": "Rubens"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2121-5177",
+     "family": "Wallrich",
+     "given": "Lukas"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8686-5325",
+     "family": "Held",
+     "given": "Leonhard"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7531-4333",
+     "family": "Heyard",
+     "given": "Rachel"
+    }
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      16
+     ]
+    ],
+    "date-time": "2026-12-16T17:54:46Z",
+    "timestamp": 1797443686000
+   },
+   "group-title": "MetaArXiv",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      16
+     ]
+    ]
+   },
+   "title": [
+    "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations"
+   ]
+  },
   "10.31222/osf.io/me2ub": {
    "DOI": "10.31222/osf.io/me2ub",
    "author": [
@@ -118711,6 +118809,45 @@
     "Studying Socioeconomic Status: Conceptual Problems and an Alternative Path Forward"
    ]
   },
+  "10.31234/osf.io/2a49m_v1": {
+   "DOI": "10.31234/osf.io/2a49m_v1",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6838-6307",
+     "family": "Milfont",
+     "given": "Taciano L"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9699-9098",
+     "family": "Hodson",
+     "given": "Gordon"
+    }
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      16
+     ]
+    ],
+    "date-time": "2026-12-16T18:25:50Z",
+    "timestamp": 1797445550000
+   },
+   "group-title": "PsyArXiv",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      27
+     ]
+    ]
+   },
+   "title": [
+    "Understanding and Avoiding Construct Redundancy Fallacies in Environmental Psychology"
+   ]
+  },
   "10.31234/osf.io/2mzdq": {
    "DOI": "10.31234/osf.io/2mzdq",
    "author": [
@@ -118864,6 +119001,7 @@
      "given": "Oumar"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1187-1699",
      "family": "Becker",
      "given": "Maja"
     },
@@ -118886,6 +119024,7 @@
      "given": "Giulio"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4129-1743",
      "family": "Dimdins",
      "given": "Girts"
     },
@@ -118984,10 +119123,12 @@
      "given": "Sanaz"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8724-650X",
      "family": "Tong",
      "given": "Eddie M W"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-3161-0309",
      "family": "Torres",
      "given": "Ana Raquel Rosas"
     },
@@ -119034,8 +119175,8 @@
       16
      ]
     ],
-    "date-time": "2022-06-16T10:22:11Z",
-    "timestamp": 1655374931000
+    "date-time": "2022-06-16T06:22:11Z",
+    "timestamp": 1655360531000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -119131,8 +119272,8 @@
       24
      ]
     ],
-    "date-time": "2023-06-24T05:02:31Z",
-    "timestamp": 1687582951000
+    "date-time": "2023-06-24T01:02:31Z",
+    "timestamp": 1687568551000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -124003,6 +124144,7 @@
      "given": "Pia K."
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-5259-642X",
      "family": "Pennington",
      "given": "Charlotte Rebecca"
     },
@@ -124204,7 +124346,7 @@
     ]
    },
    "title": [
-    "Eisner, L. &amp;amp; Hässler, T., (2024). Panel Svizzero LGBTIQ+ Panel – Rapporto di sintesi 2023."
+    "Eisner, L. &amp; Hässler, T., (2024). Panel Svizzero LGBTIQ+ Panel – Rapporto di sintesi 2023."
    ]
   },
   "10.31234/osf.io/4e27t": {
@@ -124258,6 +124400,7 @@
    "DOI": "10.31234/osf.io/4e27t_v1",
    "author": [
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     },
@@ -124387,6 +124530,7 @@
      "given": "Oumar"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1187-1699",
      "family": "Becker",
      "given": "Maja"
     },
@@ -124414,6 +124558,7 @@
      "given": "Giulio"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4129-1743",
      "family": "Dimdins",
      "given": "Girts"
     },
@@ -124513,10 +124658,12 @@
      "given": "William B."
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8724-650X",
      "family": "Tong",
      "given": "Eddie M W"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-3161-0309",
      "family": "Torres",
      "given": "Ana Raquel Rosas"
     },
@@ -124557,8 +124704,8 @@
       30
      ]
     ],
-    "date-time": "2023-03-30T05:00:37Z",
-    "timestamp": 1680152437000
+    "date-time": "2023-03-30T01:00:37Z",
+    "timestamp": 1680138037000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -124606,8 +124753,8 @@
       13
      ]
     ],
-    "date-time": "2023-10-13T05:00:40Z",
-    "timestamp": 1697173240000
+    "date-time": "2023-10-13T01:00:40Z",
+    "timestamp": 1697158840000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -124678,6 +124825,7 @@
      "given": "Karen"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1187-1699",
      "family": "Becker",
      "given": "Maja"
     },
@@ -124759,6 +124907,7 @@
      "given": "Stefan"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-2082-0685",
      "family": "Akkas",
      "given": "Handan"
     },
@@ -124840,6 +124989,7 @@
      "given": "Stephen"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5635-181X",
      "family": "Marsh",
      "given": "Abigail"
     },
@@ -124875,6 +125025,7 @@
      "given": "Krystian"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8488-0273",
      "family": "Ghai",
      "given": "Sakshi"
     },
@@ -124998,6 +125149,7 @@
      "given": "Michele"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9683-8590",
      "family": "Standage",
      "given": "Martyn"
     },
@@ -125035,6 +125187,7 @@
      "given": "Ennio"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6778-6744",
      "family": "Verheyen",
      "given": "Steven"
     },
@@ -125054,6 +125207,7 @@
      "given": "Andrés"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-5729-7373",
      "family": "Wang",
      "given": "Yilin Andre"
     },
@@ -125295,10 +125449,12 @@
      "given": "Klara"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4771-2000",
      "family": "KARABABA",
      "given": "Alper"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-6787-7673",
      "family": "Walczak",
      "given": "Radoslaw B."
     },
@@ -125567,10 +125723,12 @@
      "given": "Ilka Helene"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6477-6233",
      "family": "Sharifian",
      "given": "MohammadHasan"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-0861-2066",
      "family": "Hadjisolomou",
      "given": "Stavros P."
     },
@@ -125610,6 +125768,7 @@
      "given": "Tiago Jessé Souza"
     },
     {
+     "ORCID": "https://orcid.org/0009-0006-5095-6221",
      "family": "Baker",
      "given": "Aaron"
     },
@@ -125831,6 +125990,7 @@
      "given": "Laura"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-8869-3208",
      "family": "Eerdmans",
      "given": "Rose"
     },
@@ -126003,6 +126163,7 @@
      "given": "Islam"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6039-6946",
      "family": "Spasovski",
      "given": "Ognen"
     },
@@ -126034,6 +126195,7 @@
      "given": "Scarlett"
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-8578-6983",
      "family": "Takagi",
      "given": "Ryunosuke"
     },
@@ -126153,6 +126315,7 @@
      "given": "Brandon"
     },
     {
+     "ORCID": "https://orcid.org/0009-0005-3094-6440",
      "family": "Hsieh",
      "given": "Yi-Chen"
     },
@@ -126277,6 +126440,7 @@
      "given": "Karen"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1187-1699",
      "family": "Becker",
      "given": "Maja"
     },
@@ -126440,6 +126604,7 @@
      "given": "Stephen"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5635-181X",
      "family": "Marsh",
      "given": "Abigail"
     },
@@ -126475,6 +126640,7 @@
      "given": "Krystian"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8488-0273",
      "family": "Ghai",
      "given": "Sakshi"
     },
@@ -126598,6 +126764,7 @@
      "given": "Michele"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9683-8590",
      "family": "Standage",
      "given": "Martyn"
     },
@@ -126635,6 +126802,7 @@
      "given": "Ennio"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6778-6744",
      "family": "Verheyen",
      "given": "Steven"
     },
@@ -126654,6 +126822,7 @@
      "given": "Andrés"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-5729-7373",
      "family": "Wang",
      "given": "Yilin Andre"
     },
@@ -126895,10 +127064,12 @@
      "given": "Klara"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4771-2000",
      "family": "KARABABA",
      "given": "Alper"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-6787-7673",
      "family": "Walczak",
      "given": "Radoslaw B."
     },
@@ -127167,10 +127338,12 @@
      "given": "Ilka Helene"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6477-6233",
      "family": "Sharifian",
      "given": "MohammadHasan"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-0861-2066",
      "family": "Hadjisolomou",
      "given": "Stavros P."
     },
@@ -127210,6 +127383,7 @@
      "given": "Tiago Jessé Souza"
     },
     {
+     "ORCID": "https://orcid.org/0009-0006-5095-6221",
      "family": "Baker",
      "given": "Aaron"
     },
@@ -127834,6 +128008,7 @@
    "DOI": "10.31234/osf.io/5j4bx_v1",
    "author": [
     {
+     "ORCID": "https://orcid.org/0009-0009-4084-253X",
      "family": "Davies-Rommetveit",
      "given": "Sunniva"
     },
@@ -127843,10 +128018,12 @@
      "given": "Nicole"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-7218-4265",
      "family": "Douch",
      "given": "Jenny"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-2402-7809",
      "family": "Gardner",
      "given": "Peter"
     },
@@ -128086,8 +128263,8 @@
       26
      ]
     ],
-    "date-time": "2022-05-26T14:24:18Z",
-    "timestamp": 1653575058000
+    "date-time": "2022-05-26T10:24:18Z",
+    "timestamp": 1653560658000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -128184,8 +128361,8 @@
       22
      ]
     ],
-    "date-time": "2025-04-22T22:01:46Z",
-    "timestamp": 1745359306000
+    "date-time": "2025-04-22T18:01:46Z",
+    "timestamp": 1745344906000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -128239,8 +128416,8 @@
       22
      ]
     ],
-    "date-time": "2023-09-22T05:02:47Z",
-    "timestamp": 1695358967000
+    "date-time": "2023-09-22T01:02:47Z",
+    "timestamp": 1695344567000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -128337,8 +128514,8 @@
       7
      ]
     ],
-    "date-time": "2023-07-07T05:01:35Z",
-    "timestamp": 1688706095000
+    "date-time": "2023-07-07T01:01:35Z",
+    "timestamp": 1688691695000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -128443,6 +128620,7 @@
      "given": "Slieman"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-6441-7150",
      "family": "Clarke",
      "given": "Edward John Roy"
     },
@@ -128455,6 +128633,7 @@
      "given": "Verena"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0807-463X",
      "family": "Imhoff",
      "given": "Roland"
     }
@@ -128733,6 +128912,7 @@
      "given": "Sakshi"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-8127-0034",
      "family": "Carneiro",
      "given": "Clarissa França Dias"
     },
@@ -128804,6 +128984,7 @@
      "given": "Bita"
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-1464-4750",
      "family": "Al-Majed",
      "given": "Saad"
     },
@@ -128970,6 +129151,7 @@
      "given": "Sakshi"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-8127-0034",
      "family": "Carneiro",
      "given": "Clarissa França Dias"
     },
@@ -129041,6 +129223,7 @@
      "given": "Bita"
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-1464-4750",
      "family": "Al-Majed",
      "given": "Saad"
     },
@@ -129184,7 +129367,7 @@
     ]
    },
    "title": [
-    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp;amp; Bias in Study Results"
+    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp; Bias in Study Results"
    ]
   },
   "10.31234/osf.io/7wfjt_v2": {
@@ -129249,7 +129432,7 @@
     ]
    },
    "title": [
-    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp;amp; Bias in Study Results"
+    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp; Bias in Study Results"
    ]
   },
   "10.31234/osf.io/7wfjt_v3": {
@@ -129314,7 +129497,7 @@
     ]
    },
    "title": [
-    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp;amp; Bias in Study Results"
+    "Side Effects of Experience Sampling Protocols:A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp; Bias in Study Results"
    ]
   },
   "10.31234/osf.io/7wfjt_v4": {
@@ -129379,7 +129562,7 @@
     ]
    },
    "title": [
-    "Side Effects of Experience Sampling Protocols: A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp;amp; Bias in Study Results"
+    "Side Effects of Experience Sampling Protocols: A Systematic Analysis of How They Affect Data Quality, Data Quantity &amp; Bias in Study Results"
    ]
   },
   "10.31234/osf.io/843kf_v1": {
@@ -129495,6 +129678,7 @@
      "given": "Dmitry"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8775-7289",
      "family": "Gallyamova",
      "given": "Albina"
     },
@@ -129538,6 +129722,7 @@
      "given": "Dmitry"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8775-7289",
      "family": "Gallyamova",
      "given": "Albina"
     },
@@ -129590,11 +129775,11 @@
      [
       2024,
       11,
-      9
+      8
      ]
     ],
-    "date-time": "2024-11-09T00:01:26Z",
-    "timestamp": 1731110486000
+    "date-time": "2024-11-08T19:01:26Z",
+    "timestamp": 1731092486000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -129708,6 +129893,7 @@
      "given": "Maria-Therese"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9691-1524",
      "family": "Gurbisz",
      "given": "Dominika"
     },
@@ -129956,10 +130142,12 @@
      "given": "Sobhan"
     },
     {
+     "ORCID": "https://orcid.org/0009-0005-8085-7059",
      "family": "Blackall",
      "given": "T"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1187-1699",
      "family": "Becker",
      "given": "Maja"
     },
@@ -130037,6 +130225,7 @@
      "given": "Alma"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4771-2000",
      "family": "KARABABA",
      "given": "Alper"
     },
@@ -130046,10 +130235,12 @@
      "given": "Ana Maria"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0506-6861",
      "family": "Zsido",
      "given": "Andras N."
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-5236-9841",
      "family": "Giugovaz",
      "given": "Angela"
     },
@@ -130148,6 +130339,7 @@
      "given": "Audris"
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-8171-8609",
      "family": "Nehvi",
      "given": "Ayesha Farooq"
     },
@@ -130204,6 +130396,7 @@
      "given": "Behrooz"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-0861-2066",
      "family": "Hadjisolomou",
      "given": "Stavros P."
     },
@@ -130428,6 +130621,7 @@
      "given": "Halil Emre"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-2082-0685",
      "family": "Akkas",
      "given": "Handan"
     },
@@ -130436,6 +130630,7 @@
      "given": "Harry"
     },
     {
+     "ORCID": "https://orcid.org/0009-0001-4061-1573",
      "family": "Kusakabe",
      "given": "Haruno"
     },
@@ -130570,6 +130765,7 @@
      "given": "Lalitha"
     },
     {
+     "ORCID": "https://orcid.org/0009-0008-1542-1963",
      "family": "Pedretti",
      "given": "Lavinia M."
     },
@@ -130643,6 +130839,7 @@
      "given": "Michael E. W."
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-1393-1149",
      "family": "Pasek",
      "given": "Michael H."
     },
@@ -130807,6 +131004,7 @@
      "given": "Sofia"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-8014-9443",
      "family": "Manusyan",
      "given": "Sona"
     },
@@ -130931,6 +131129,7 @@
      "given": "Zoran"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     }
@@ -131070,6 +131269,7 @@
      "given": "Alma"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-4771-2000",
      "family": "KARABABA",
      "given": "Alper"
     },
@@ -132208,6 +132408,7 @@
      "given": "Andrea"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-6787-7673",
      "family": "Walczak",
      "given": "Radoslaw B."
     },
@@ -132352,6 +132553,7 @@
      "given": "Khiem"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     }
@@ -132571,6 +132773,7 @@
      "given": "Augusto"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-0861-2066",
      "family": "Hadjisolomou",
      "given": "Stavros P."
     },
@@ -132707,6 +132910,7 @@
      "given": "Maarten"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-0597-8708",
      "family": "Bühner",
      "given": "Markus"
     },
@@ -132936,6 +133140,7 @@
      "given": "John"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5879-8033",
      "family": "Alfano",
      "given": "Mark"
     },
@@ -133340,6 +133545,7 @@
      "given": "Jane"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-2264-7388",
      "family": "Córdoba-Delgado",
      "given": "Mateo Andres"
     },
@@ -133926,6 +134132,7 @@
      "given": "Daniel"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8085-5038",
      "family": "Verkoeijen",
      "given": "Peter"
     },
@@ -134205,7 +134412,7 @@
     ]
    },
    "title": [
-    "Eisner, L. &amp;amp; Hässler, T., (2024). Panel Suisse LGBTIQ+ – Rapport de synthèse 2023"
+    "Eisner, L. &amp; Hässler, T., (2024). Panel Suisse LGBTIQ+ – Rapport de synthèse 2023"
    ]
   },
   "10.31234/osf.io/b9d58": {
@@ -134275,6 +134482,7 @@
      "given": "Indro"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5879-8033",
      "family": "Alfano",
      "given": "Mark"
     },
@@ -134369,10 +134577,12 @@
      "given": "Simon"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-8775-7289",
      "family": "Gallyamova",
      "given": "Albina"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9561-8983",
      "family": "Garrido-Vásquez",
      "given": "Patricia"
     },
@@ -134410,6 +134620,7 @@
      "given": "Dmitry"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-1456-6801",
      "family": "Hernández-Mondragón",
      "given": "Alma Cristal"
     },
@@ -134893,8 +135104,8 @@
       19
      ]
     ],
-    "date-time": "2023-06-19T18:40:41Z",
-    "timestamp": 1687200041000
+    "date-time": "2023-06-19T14:40:41Z",
+    "timestamp": 1687185641000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -135452,8 +135663,8 @@
       28
      ]
     ],
-    "date-time": "2024-06-28T11:31:34Z",
-    "timestamp": 1719574294000
+    "date-time": "2024-06-28T07:31:34Z",
+    "timestamp": 1719559894000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -136094,8 +136305,8 @@
       26
      ]
     ],
-    "date-time": "2025-03-26T15:22:08Z",
-    "timestamp": 1743002528000
+    "date-time": "2025-03-26T11:22:08Z",
+    "timestamp": 1742988128000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -136168,6 +136379,7 @@
      "given": "Cassandra Lynn"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-9159-2774",
      "family": "Richardson",
      "given": "Michael J"
     },
@@ -136383,6 +136595,7 @@
      "given": "Yashvin"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-5729-7373",
      "family": "Wang",
      "given": "Yilin Andre"
     },
@@ -136391,6 +136604,7 @@
      "given": "Daniel"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5376-9831",
      "family": "Tyson",
      "given": "Gabriella"
     },
@@ -136498,6 +136712,7 @@
      "given": "Yashvin"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-5729-7373",
      "family": "Wang",
      "given": "Yilin Andre"
     },
@@ -136506,6 +136721,7 @@
      "given": "Daniel"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5376-9831",
      "family": "Tyson",
      "given": "Gabriella"
     },
@@ -136828,8 +137044,8 @@
       28
      ]
     ],
-    "date-time": "2024-01-28T05:01:24Z",
-    "timestamp": 1706418084000
+    "date-time": "2024-01-28T00:01:24Z",
+    "timestamp": 1706400084000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -137337,8 +137553,8 @@
       16
      ]
     ],
-    "date-time": "2024-04-16T21:32:36Z",
-    "timestamp": 1713303156000
+    "date-time": "2024-04-16T17:32:36Z",
+    "timestamp": 1713288756000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -139282,6 +139498,7 @@
      "given": "Ruri"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-7543-1217",
      "family": "Tasa",
      "given": "Hande"
     },
@@ -139792,6 +140009,7 @@
      "given": "Mitja D"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-1490-8584",
      "family": "Rau",
      "given": "Richard"
     }
@@ -139973,8 +140191,8 @@
       19
      ]
     ],
-    "date-time": "2024-04-19T11:52:45Z",
-    "timestamp": 1713527565000
+    "date-time": "2024-04-19T07:52:45Z",
+    "timestamp": 1713513165000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -140437,6 +140655,7 @@
      "given": "Yashvin"
     },
     {
+     "ORCID": "https://orcid.org/0000-0001-5362-3787",
      "family": "Szabelska",
      "given": "Anna"
     },
@@ -140734,8 +140953,8 @@
       26
      ]
     ],
-    "date-time": "2025-03-26T15:22:10Z",
-    "timestamp": 1743002530000
+    "date-time": "2025-03-26T11:22:10Z",
+    "timestamp": 1742988130000
    },
    "group-title": "PsyArXiv",
    "published": {
@@ -140957,6 +141176,7 @@
      "given": "Lukas"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     },
@@ -141059,6 +141279,7 @@
      "given": "Lukas"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     },
@@ -141161,6 +141382,7 @@
      "given": "Lukas"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     },
@@ -141263,6 +141485,7 @@
      "given": "Lukas"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
      "family": "Silverstein",
      "given": "Priya"
     },
@@ -141543,6 +141766,7 @@
      "given": "Jan Philipp"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-4720-2411",
      "family": "Schulze",
      "given": "Lars"
     },
@@ -142081,6 +142305,7 @@
      "given": "Louise"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-2102-4701",
      "family": "Trógolo",
      "given": "Mario A."
     },
@@ -142114,6 +142339,7 @@
      "given": "E"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-0506-6861",
      "family": "Zsido",
      "given": "Andras N."
     },
@@ -158700,7 +158926,8 @@
    "10.1177/19485506241284079",
    "10.1177/19485506241305698",
    "10.1177/19485506261469897",
-   "10.1371/journal.pone.0264031"
+   "10.1371/journal.pone.0264031",
+   "10.31234/osf.io/2a49m_v1"
   ],
   "0000-0002-0185-8805": [
    "10.1002/ejsp.2966",
@@ -159812,6 +160039,8 @@
    "10.31222/osf.io/ad2w6_v3",
    "10.31222/osf.io/ad2w6_v4",
    "10.31222/osf.io/ad2w6_v5",
+   "10.31222/osf.io/gws7h",
+   "10.31222/osf.io/gws7h_v1",
    "10.31222/osf.io/me2ub",
    "10.31222/osf.io/me2ub_v1",
    "10.31222/osf.io/qnckf_v1",
