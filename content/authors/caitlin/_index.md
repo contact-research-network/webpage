@@ -5,7 +5,7 @@ title: Caitlin Baker
 superuser: true
 
 # Last name first
-weight: 16
+weight: 24
 
 # Role/position
 role: Lecturer
@@ -30,5 +30,5 @@ social:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Network Members
+- Former Network Committee
 ---

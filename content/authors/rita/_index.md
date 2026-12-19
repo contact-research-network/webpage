@@ -8,7 +8,7 @@ superuser: true
 weight: 22
 
 # Role/position
-role: Research Fellow
+role: 'Research Fellow<span class="role-line">Summit Organiser</span>'
 
 # Organizations/Affiliations
 organizations:
