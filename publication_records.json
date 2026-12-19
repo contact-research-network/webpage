@@ -80272,6 +80272,73 @@
     "How and when remote workdays impact employee daily social need fulfilment"
    ]
   },
+  "10.1111/joop.70180": {
+   "DOI": "10.1111/joop.70180",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-2750-0710",
+     "family": "Rinker",
+     "given": "Laura"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9629-1735",
+     "family": "Schweitzer",
+     "given": "Vera"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2585-3427",
+     "family": "Gerpott",
+     "given": "Fabiola H."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6711-5732",
+     "family": "Fasbender",
+     "given": "Ulrike"
+    }
+   ],
+   "container-title": [
+    "Journal of Occupational and Organizational Psychology"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      18
+     ]
+    ],
+    "date-time": "2026-12-18T19:15:09Z",
+    "timestamp": 1797621309000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      18
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "title": [
+    "The daily emotional complexity of downward social comparisons: Implications for knowledge exchange among colleagues"
+   ]
+  },
   "10.1111/jopy.12803": {
    "DOI": "10.1111/jopy.12803",
    "author": [
@@ -91200,6 +91267,14 @@
      ]
     ]
    },
+   "published-print": {
+    "date-parts": [
+     [
+      2027,
+      1
+     ]
+    ]
+   },
    "title": [
     "Solidarity With Palestinians in Germany and the United Kingdom: The Distinctiveness of Beliefs, Emotions, and Attitudes for Third-Party Solidarity in Democratic, Yet Issue-Specific Repressive Contexts"
    ]
@@ -91247,6 +91322,14 @@
       2026,
       1,
       19
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2027,
+      1
      ]
     ]
    },
@@ -91332,6 +91415,14 @@
       2026,
       2,
       5
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2027,
+      1
      ]
     ]
    },
@@ -104050,6 +104141,63 @@
    },
    "title": [
     "Lifetime prevalence of questionable health behaviors and their psychological roots: A preregistered nationally representative survey"
+   ]
+  },
+  "10.14264/1fa0b56": {
+   "DOI": "10.14264/1fa0b56",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0004-1372-0733",
+     "family": "Gray",
+     "given": "Alysha"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9533-1256",
+     "family": "Barlow",
+     "given": "Fiona Kate"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7108-7287",
+     "family": "Lee",
+     "given": "Rennie"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8723-9000",
+     "family": "Baxter",
+     "given": "Janeen"
+    }
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      18
+     ]
+    ],
+    "date-time": "2026-12-18T04:17:48Z",
+    "timestamp": 1797567468000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      18
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      18
+     ]
+    ]
+   },
+   "title": [
+    "Gender attitudes and relationship satisfaction in couples: a longitudinal dyadic study"
    ]
   },
   "10.14293/pr2199.000214.v1": {
@@ -134532,6 +134680,7 @@
      "given": "Viktoria"
     },
     {
+     "ORCID": "https://orcid.org/0000-0003-4152-3580",
      "family": "Czarnek",
      "given": "Gabriela"
     },
@@ -143572,6 +143721,7 @@
      "given": "Christopher R"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9873-6096",
      "family": "Maier",
      "given": "Maximilian"
     },
@@ -143611,6 +143761,7 @@
      "given": "Konstantinos"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9325-4020",
      "family": "O",
      "given": "Jiaqing"
     },
@@ -144220,6 +144371,7 @@
      "given": "Christopher R"
     },
     {
+     "ORCID": "https://orcid.org/0000-0002-9873-6096",
      "family": "Maier",
      "given": "Maximilian"
     },
@@ -158785,7 +158937,8 @@
    "10.1111/jasp.70095",
    "10.1111/joop.12539",
    "10.1111/joop.70111",
-   "10.1111/joop.70150"
+   "10.1111/joop.70150",
+   "10.1111/joop.70180"
   ],
   "0000-0001-6716-9212": [
    "10.1002/ejsp.2966",
@@ -158934,6 +159087,7 @@
    "10.1111/vox.13479",
    "10.1177/10778012261459446",
    "10.1177/13684302261475934",
+   "10.14264/1fa0b56",
    "10.31234/osf.io/5gnve",
    "10.31234/osf.io/9jfct",
    "10.31234/osf.io/c6r29",
