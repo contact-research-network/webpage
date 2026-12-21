@@ -85871,6 +85871,133 @@
     "A Social Psychological Perspective on Structural Violence"
    ]
   },
+  "10.1111/spc3.70199": {
+   "DOI": "10.1111/spc3.70199",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-7487-3398",
+     "family": "Seetahul",
+     "given": "Y."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0540-3998",
+     "family": "Elsherif",
+     "given": "M. M."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8677-2276",
+     "family": "Zygar‐Hoffmann",
+     "given": "C."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2121-5177",
+     "family": "Wallrich",
+     "given": "L."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
+     "family": "Silverstein",
+     "given": "P."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9367-6987",
+     "family": "Sætrevik",
+     "given": "B."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4066-8086",
+     "family": "Pit",
+     "given": "I. L."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0327-6507",
+     "family": "Lönneker",
+     "given": "H. D."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4654-4129",
+     "family": "Heiser",
+     "given": "N."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9941-2624",
+     "family": "Handley‐Miner",
+     "given": "I. J."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1144-7970",
+     "family": "Graham",
+     "given": "C. J."
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0002-3988-0917",
+     "family": "Chou",
+     "given": "Y. Y."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5025-0460",
+     "family": "Buttliere",
+     "given": "B."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6211-8600",
+     "family": "Bochynska",
+     "given": "A."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2539-7011",
+     "family": "Beitner",
+     "given": "J."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9549-5936",
+     "family": "Neff",
+     "given": "M.B."
+    }
+   ],
+   "container-title": [
+    "Social and Personality Psychology Compass"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      21
+     ]
+    ],
+    "date-time": "2026-12-21T04:44:01Z",
+    "timestamp": 1797828241000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      20
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "title": [
+    "What Pilot Studies Can (and Cannot) Do for Validity in Psychological Research"
+   ]
+  },
   "10.1111/vox.13479": {
    "DOI": "10.1111/vox.13479",
    "author": [
@@ -100648,6 +100775,72 @@
    },
    "title": [
     "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality"
+   ]
+  },
+  "10.1177/19485506261514499": {
+   "DOI": "10.1177/19485506261514499",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-1486-5342",
+     "family": "Peetz",
+     "given": "Hannah K."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4671-4960",
+     "family": "Meleady",
+     "given": "Rose"
+    },
+    {
+     "family": "McKeown",
+     "given": "Shelley"
+    },
+    {
+     "family": "Leckie",
+     "given": "George"
+    },
+    {
+     "family": "Broadwood",
+     "given": "Jo"
+    },
+    {
+     "family": "Vine",
+     "given": "Jeni"
+    }
+   ],
+   "container-title": [
+    "Social Psychological and Personality Science"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      20
+     ]
+    ],
+    "date-time": "2026-12-20T06:24:58Z",
+    "timestamp": 1797747898000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      19
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      19
+     ]
+    ]
+   },
+   "title": [
+    "Dynamic Drivers of Everyday Interethnic Contact: Evidence from a Large-Scale Daily Diary Study in England"
    ]
   },
   "10.1177/20551029251349409": {
@@ -159362,6 +159555,7 @@
    "10.1016/j.cortex.2023.11.012",
    "10.1017/s0140525x23002248",
    "10.1111/jora.70037",
+   "10.1177/19485506261514499",
    "10.31222/osf.io/3ks6r",
    "10.31222/osf.io/twqsv_v1",
    "10.31234/osf.io/3qmj4",
@@ -159623,6 +159817,7 @@
    "10.1037/pspi0000538",
    "10.1111/bjso.12537",
    "10.1111/bjso.70068",
+   "10.1177/19485506261514499",
    "10.31234/osf.io/n4fpx_v1"
   ],
   "0000-0002-4787-0631": [
@@ -160347,6 +160542,7 @@
    "10.1002/ejsp.2822",
    "10.1007/s10869-024-09977-0",
    "10.1016/j.socec.2025.102502",
+   "10.1111/spc3.70199",
    "10.1177/25152459251348431",
    "10.31222/osf.io/ad2w6_v1",
    "10.31222/osf.io/ad2w6_v2",
