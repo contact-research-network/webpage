@@ -6191,8 +6191,8 @@
       3
      ]
     ],
-    "date-time": "2023-09-03T12:37:57Z",
-    "timestamp": 1693744677000
+    "date-time": "2023-09-03T16:37:57Z",
+    "timestamp": 1693759077000
    },
    "published": {
     "date-parts": [
@@ -82439,8 +82439,8 @@
       29
      ]
     ],
-    "date-time": "2024-05-29T04:15:39Z",
-    "timestamp": 1716956139000
+    "date-time": "2024-05-29T00:15:39Z",
+    "timestamp": 1716941739000
    },
    "published": {
     "date-parts": [
@@ -82492,8 +82492,8 @@
       23
      ]
     ],
-    "date-time": "2024-09-23T10:55:39Z",
-    "timestamp": 1727088939000
+    "date-time": "2024-09-23T06:55:39Z",
+    "timestamp": 1727074539000
    },
    "published": {
     "date-parts": [
@@ -105081,6 +105081,72 @@
    },
    "title": [
     "Challenges and Opportunities for Psychological Research in the Majority World"
+   ]
+  },
+  "10.1525/collabra.177282": {
+   "DOI": "10.1525/collabra.177282",
+   "author": [
+    {
+     "family": "Song",
+     "given": "Sonja Jia"
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0008-1865-405X",
+     "family": "Huang",
+     "given": "Anna X."
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0760-7123",
+     "family": "Mangels",
+     "given": "Jana"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6634-8099",
+     "family": "Degner",
+     "given": "Juliane"
+    }
+   ],
+   "container-title": [
+    "Collabra: Psychology"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ],
+    "date-time": "2026-12-22T22:03:02Z",
+    "timestamp": 1797976982000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ]
+   },
+   "title": [
+    "Cultural Variance or Cultural Uniformity? Spontaneous Trait Inferences in Different Groups of Chinese Germans"
    ]
   },
   "10.1525/collabra.82189": {
@@ -160032,6 +160098,7 @@
    "10.1177/01461672221100336",
    "10.1177/01461672261478683",
    "10.1177/19485506261495615",
+   "10.1525/collabra.177282",
    "10.31219/osf.io/eyb36",
    "10.31234/osf.io/bzrk8",
    "10.31234/osf.io/n85ed_v1",
