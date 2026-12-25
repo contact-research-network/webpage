@@ -80282,6 +80282,65 @@
     "Asymmetric Threat Spillover Across Minority Groups: Tolerance of Cultural Expression and Institutional Accommodation"
    ]
   },
+  "10.1111/jasp.70135": {
+   "DOI": "10.1111/jasp.70135",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-2847-8175",
+     "family": "Lo Destro",
+     "given": "Calogero"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7299-6271",
+     "family": "Garau",
+     "given": "Tania"
+    },
+    {
+     "family": "Moavero",
+     "given": "Vittoria"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2250-3533",
+     "family": "Visintin",
+     "given": "Emilio Paolo"
+    }
+   ],
+   "container-title": [
+    "Journal of Applied Social Psychology"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      24
+     ]
+    ],
+    "date-time": "2026-12-24T12:21:25Z",
+    "timestamp": 1798114885000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      24
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      24
+     ]
+    ]
+   },
+   "title": [
+    "Imagined Intergroup Contact With Ex‐Prisoners: Effects on Immediate Intergroup Attitudes and Reintegration‐Oriented Helping Intentions"
+   ]
+  },
   "10.1111/jmft.12659": {
    "DOI": "10.1111/jmft.12659",
    "author": [
@@ -155459,6 +155518,111 @@
     "Discursos estudiantiles sobre el ambiente y su conservación en una institución educativa de Neiva, Huila: Análisis crítico del discurso mediante cartografía social"
    ]
   },
+  "10.70744/metaror.193.1": {
+   "DOI": "10.70744/metaror.193.1",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6446-1901",
+     "family": "Röseler",
+     "given": "Lukas"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2121-5177",
+     "family": "Wallrich",
+     "given": "Lukas"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1331-6683",
+     "family": "Hartmann",
+     "given": "Helena"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8466-7328",
+     "family": "Altegoer",
+     "given": "Luisa"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8890-2775",
+     "family": "Boyce",
+     "given": "Veronica"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7874-1261",
+     "family": "Field",
+     "given": "Sarahanne"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3087-1002",
+     "family": "Goltermann",
+     "given": "Janik"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0490-7035",
+     "family": "Hüffmeier",
+     "given": "Joachim"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5259-642X",
+     "family": "Pennington",
+     "given": "Charlotte Rebecca"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7487-7898",
+     "family": "Pittelkow",
+     "given": "Merle-Marie"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0095-339X",
+     "family": "Silverstein",
+     "given": "Priya"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5030-4091",
+     "family": "van Ravenzwaaij",
+     "given": "Don"
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9000-8513",
+     "family": "Azevedo",
+     "given": "Flavio"
+    }
+   ],
+   "container-title": [
+    "MetaResearch Open Review"
+   ],
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      24
+     ]
+    ],
+    "date-time": "2026-12-24T14:13:48Z",
+    "timestamp": 1798121628000
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      4
+     ]
+    ]
+   },
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      4
+     ]
+    ]
+   },
+   "title": [
+    "Handbook for Reproduction and Replication Studies"
+   ]
+  },
   "10.70744/metaror.193.1.ar": {
    "DOI": "10.70744/metaror.193.1.ar",
    "author": [
@@ -159499,7 +159663,8 @@
   ],
   "0000-0001-7299-6271": [
    "10.1002/casp.70304",
-   "10.1111/jasp.70034"
+   "10.1111/jasp.70034",
+   "10.1111/jasp.70135"
   ],
   "0000-0001-7364-362X": [
    "10.1002/casp.2642",
@@ -160809,6 +160974,7 @@
    "10.32614/cran.package.citesource",
    "10.5334/jopd.101",
    "10.5964/meth.17705",
+   "10.70744/metaror.193.1",
    "10.70744/metaror.193.1.ar"
   ],
   "0000-0003-2164-342X": [
@@ -160829,6 +160995,7 @@
    "10.1037/edu0001101",
    "10.1037/pspi0000365",
    "10.1111/jasp.70034",
+   "10.1111/jasp.70135",
    "10.1177/13684302221075691",
    "10.1177/13684302241309539",
    "10.1515/reveh-2022-0093",
