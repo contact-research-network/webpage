@@ -5,10 +5,10 @@ title: Molly Adams
 superuser: true
 
 # Last name first
-weight: 18
+weight: 22
 
 # Role/position
-role: 'PhD Student<span class="role-line">Social Media</span>'
+role: 'PhD Student<span class="role-line">Former Social Media</span>'
 
 # Organizations/Affiliations
 organizations:
@@ -33,5 +33,5 @@ social:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Network Committee
+- Former Network Committee
 ---
